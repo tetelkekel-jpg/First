@@ -9,7 +9,7 @@ const frases = [
 const numero = Math.floor(Math.random() * frases.length);
 
 console.log("🎲 Mensagem aleatória:");
-console.log(frases[numero]);
+console.log(frases[numero]); gggg
 
 
 
